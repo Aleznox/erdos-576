@@ -53,4 +53,8 @@ A finite lower bound for one value of `n` only. It does not determine
 `ex(20; Q₃)` exactly and says nothing about the asymptotic order of
 `ex(n; Q₃)`, which remains open.
 
+## Prior work
+
+The same bound, 83 edges on 20 vertices, has been public since 24 November 2026 in HaogeBob/erdos576-cube. Credit for priority goes there; this repository is an independent confirmation.
+
 License: MIT.
